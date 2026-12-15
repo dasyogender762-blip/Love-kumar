@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Mohit Kirana Store",
+  "description": "Local village grocery ordering app for Mohit Kirana Store, Nadiyama, Bhagalpur, Bihar with search, cart, and WhatsApp order checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
